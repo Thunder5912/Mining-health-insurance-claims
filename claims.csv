@@ -1,0 +1,7 @@
+claim_id,patient_id,provider_id,claim_amount,approved_amount,diagnosis_code,claim_status
+C001,P001,H001,12000,12000,D11,Approved
+C002,P002,H001,90000,20000,D09,Approved
+C003,P003,H002,15000,15000,D12,Approved
+C004,P004,H001,70000,5000,D09,Denied
+C005,P005,H003,45000,40000,D05,Approved
+C006,P006,H001,80000,20000,D09,Denied
